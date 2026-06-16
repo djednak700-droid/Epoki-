@@ -1,0 +1,28 @@
+body{
+background-color: lightblue;
+font-family: Verdana;
+font-size: 20px;
+color: black;
+a:link
+{
+	color: purple;
+}
+
+a:visited
+{
+	color:fuchsia;
+}
+
+/* Link po najechaniu kursorem */
+a:hover
+{
+	color: green;
+}
+#footer
+	{
+		clear: both;
+		background-color: teal;
+		color: white;
+		text-align: center;
+		padding: 20px;
+	}	
